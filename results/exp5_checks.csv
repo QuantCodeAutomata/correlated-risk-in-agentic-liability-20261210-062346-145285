@@ -1,0 +1,14 @@
+claim,holds,detail
+"overlap identity O(P^g, Q^g) = 2g + (1-2g) O(P, Q) for random asymmetric laws and product designs",True,max abs error 5.55e-16
+robust saving is between 0 and the saving of the boundary experiment gamma = gamma_bar,True,160 cases
+robust saving <= M*lambda (R_tau^0 - R_{tau/(2 gamma_bar)}^0) whenever tau <= 2 gamma_bar,True,115 cases; max excess 5.55e-16
+"worst case over gamma in [0, gamma_bar] of the optimized charge is attained at gamma = gamma_bar",True,160 cases
+boundary-experiment saving does not increase with gamma_bar,True,
+the robust charge equals the optimized charge of the boundary experiment,True,max abs gap 6.66e-16
+ML-routed saving of every design (counts k and depths) is at most the bound for tau <= 2 gamma_bar,True,"28 (gamma_bar, tau) cells over 14 designs"
+the supremum of savings over designs vanishes (< 1e-9) at tau <= 1e-3 for every gamma_bar,True,max 0.00e+00
+"saving falls below the positive setup cost F = 0.05 for every gamma_bar at small enough tau (largest such tau: {0.05: 0.01, 0.1: 0.01, 0.2: 0.05, 0.4: 0.1})",True,
+"bound is nonnegative, and nondecreasing in tau for tau <= p",True,
+"bound is zero for tau <= 2 gamma_bar p, so it tends to zero as tau -> 0",True,
+uncontaminated perfect diagnostic has a positive limiting gain (equation (6)),True,gain 0.4000
+"under any gamma_bar > 0, Theta_s = Theta for every record and the limiting gain is zero",True,"gains [0.0, 0.0, 0.0, 0.0]"
