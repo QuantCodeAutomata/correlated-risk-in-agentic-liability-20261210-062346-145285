@@ -1,0 +1,25 @@
+claim,holds,detail
+condition (17) with H = kappa for binary exponential-accuracy panels (max log-multiplier / (H d) <= 1),True,max 1.0000 over 1000 draws
+condition (17) with H = 2 max|h_s| for exponential-family records,True,max 0.9906
+"alpha_E <= min{O, 1/2}",True,20 panels
+alpha_E = O/2 under reflection,True,max gap 8.33e-17
+random nonnegative menus: incentive-compatible omega <= bound (19) (finite-deviation form),True,"100 menus, 300 deteriorations; max ratio 0.6133"
+complete-liability programs: optimal omega <= bound (19),True,36 programs; max ratio 0.9628
+every program with positive omega satisfies the setup bound (18),True,"32 programs with positive omega, 4 infeasible (unfunded)"
+optimal omega <= reflected ceiling H_g B_tau tau/(2p - tau) (tau < p),True,max ratio 0.3173
+omega/tau equals kappa A^2/(16 p V_* (1-lambda)) at every tau,True,constant 22.2840
+optimal-response condition omega = kappa eps (1-p) b,True,
+effort e = -log(2 a tau)/kappa is the unique maximizer of producer utility (grid argmax),True,max gap 2.6e-04
+truthful reporting strictly beats constant and inverted reporting,True,
+participation: utility exceeds the zero-effort payment (1-p) b/2,True,
+bonus b <= M*ell (below the gap between claims),True,b = 10.5556
+gross saving V_*[1 - 2 p eps/tau] = V_* - A/2,True,max gap 3.6e-15
+premium increase (1-lambda)(1-p) b (1-eps) < A/4,True,
+funding slack positive at every tau < p,True,min slack 3.8089
+no finite panel at the same total effort beats the single test's correctness,True,min margin 2.24e-05
+scaled price with k = ceil((1+0.5) log(1/tau)/J) approaches (J/c)(Vbar-F)/(1+0.5) from below at the smallest tau,True,2.2611 vs 2.2612
+scaled price with k = ceil((1+0.25) log(1/tau)/J) approaches (J/c)(Vbar-F)/(1+0.25) from below at the smallest tau,True,2.7118 vs 2.7134
+optimized Omega^obs log(1/tau) is within 10% of (J/c)(Vbar - F) at the smallest tau,True,3.3798 vs 3.3918
+Omega^hid/Omega^obs falls with tau and ratio/(tau log(1/tau)) tends to H_g B_tau/(2p) / ((J/c)(Vbar - F)) within 5%,True,ratio at smallest tau 8.54e-93; ratio/(tau log) 38.657 vs limit 38.520
+reflected finite ceiling (tau/(2p - tau)) is below the unreflected ceiling (tau/(p - tau)) at every tau < p,True,
+funded D.3 contract omega stays below the reflected ceiling H_g B_tau tau/(2p - tau),True,

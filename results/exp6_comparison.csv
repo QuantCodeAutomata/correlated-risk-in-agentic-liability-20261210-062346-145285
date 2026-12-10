@@ -1,0 +1,24 @@
+metric,paper,replicated,abs_diff,verdict
+R_tau^0 (tau <= p),0.55,0.55,0.0,reproduced
+P_tau^0,37.0,37.0,0.0,reproduced
+Vbar = M*lambda*Delta,16.2,16.200000000000003,3.552713678800501e-15,reproduced
+B_tau = P_tau^0 - F - M p,26.0,26.0,0.0,reproduced
+tau=0.05: test effort,1.78,1.78,0.0,reproduced
+tau=0.05: feasible procurement,5.47,5.4697326002794995,0.00026739972050027205,reproduced
+tau=0.05: hidden upper bound,8.71,8.710144806278983,0.00014480627898194598,reproduced
+tau=0.025: test effort,2.78,2.7800000000000002,4.440892098500626e-16,reproduced
+tau=0.025: feasible procurement,4.022,4.02154846113208,0.0004515388679200427,reproduced
+tau=0.025: hidden upper bound,3.733,3.7329192026909928,8.079730900734106e-05,reproduced
+tau=0.01: test effort,3.97,3.97,0.0,reproduced
+tau=0.01: feasible procurement,3.059,3.0585651970038943,0.00043480299610587636,reproduced
+tau=0.01: hidden upper bound,1.375,1.37528602204405,0.00028602204404992726,reproduced
+tau=0.005: test effort,4.82,4.82,0.0,reproduced
+tau=0.005: feasible procurement,2.611,2.6112782089069975,0.0002782089069972571,reproduced
+tau=0.005: hidden upper bound,0.67,0.6700111389445372,1.113894453719233e-05,reproduced
+tau=0.001: test effort,6.71,6.71,0.0,reproduced
+tau=0.001: feasible procurement,1.971,1.9710527746863133,5.2774686313261654e-05,reproduced
+tau=0.001: hidden upper bound,0.131,0.13130871567254748,0.0003087156725474771,reproduced
+envelope L_obs at tau=.01,2.915,2.914918259810065,8.174018993489796e-05,reproduced
+envelope U_hid at tau=.01,1.456,1.456269210495952,0.0002692104959520769,reproduced
+envelope U_hid at tau=.025,3.953,3.9527307142032986,0.0002692857967012685,reproduced
+envelope L_obs at tau=.025,3.823,3.823430497862744,0.00043049786274407253,reproduced

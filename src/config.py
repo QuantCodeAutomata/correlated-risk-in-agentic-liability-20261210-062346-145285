@@ -116,3 +116,15 @@ EXP6_ENFORCEABLE_ERROR = 0.2  # symmetric source error for the enforceable compa
 EXP6_ENFORCEABLE_COST = 1.0  # source cost c for the enforceable comparison; not specified
 EXP6_ENFORCEABLE_ETA = [0.5, 0.25]  # slack eta in k = ceil((1+eta) log(1/tau)/J); not specified
 EXP6_ENFORCEABLE_TAU = [1e-3, 1e-6, 1e-12, 1e-24, 1e-48, 1e-96]  # tail masses for the enforceable comparison; not specified
+EXP6_PRODUCER_PRIOR = 0.5  # producer state probability pi_0 (uniform producer prior, Appendix D.3)
+EXP6_EFFORT_GRID_STEP = 0.01  # effort grid spacing d (Appendix G.2); H_g = (e^{kappa d} - 1)/d
+EXP6_LP_PANEL_SIZES = [1, 2, 3]  # numbers of binary tests in the complete-liability linear programs; not specified
+EXP6_LP_EFFORT_RANGE = (1.0, 5.0)  # range of per-test efforts drawn for the complete-liability programs; not specified
+EXP6_AUDIT_RECORD_RANGE = (3, 6)  # range of record-alphabet sizes for the exponential-family audit; not specified
+EXP6_AUDIT_MESSAGES = 3  # size of the payment menu's message set in the audit; not specified
+EXP6_AUDIT_EFFORT_RANGE = (0.5, 4.0)  # range of exponential-family efforts in the audit; not specified
+EXP6_G2_TAU = [0.05, 0.025, 0.01, 0.005, 0.001]  # tail masses of the finite comparison (Appendix G.2)
+EXP6_ENVELOPE_CHARGE_WIDTH = 0.002  # half-width of the bounds L_t, U_t around R_t^0 (Appendix G.2)
+EXP6_ENVELOPE_F_RANGE = (0.9, 1.1)  # setup-cost interval [F_-, F_+] (Appendix G.2)
+EXP6_ENVELOPE_H_FACTOR = 1.05  # H_+ = factor * H_g (Appendix G.2)
+EXP6_ENVELOPE_C_FACTOR = 1.02  # C_+ = factor * C (Appendix G.2)

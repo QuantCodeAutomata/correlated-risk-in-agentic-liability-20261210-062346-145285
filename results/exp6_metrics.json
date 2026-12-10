@@ -1,0 +1,12 @@
+{
+  "R0_lp": 0.55,
+  "R0_closed": 0.55,
+  "R_PI_lp": 0.28,
+  "P0": 37.0,
+  "Vbar": 16.200000000000003,
+  "B_tau": 26.0,
+  "Vbar_closed": 16.200000000000003,
+  "max_multiplier_ratio_binary": 1.0000000000001308,
+  "max_multiplier_ratio_family": 0.9905882625597455,
+  "audit_max_ratio": 0.613313720178754
+}
