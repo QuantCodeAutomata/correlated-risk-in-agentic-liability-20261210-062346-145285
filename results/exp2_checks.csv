@@ -1,0 +1,30 @@
+claim,holds,detail
+Omega*log(1/tau) is within 5% of J_*(Vbar-F) at tau=1e-6 (F=0.05),True,ratio 0.9882
+Omega*log(1/tau) approaches J_*(Vbar-F) from below as tau -> 0 (F=0.05),True,"ratio 0.9823 at tau=1e-10, 0.9949 at tau=1e-150"
+optimal k grows like log(1/tau)/J: cost/log(1/tau) -> 1/J_* (F=0.05),True,1.0020 at tau=1e-150
+V_d*(tau) -> Vbar (F=0.05),True,0.997343
+information per cost of the maximizing design -> J_* (F=0.05),True,single-type library: information per cost equals J_* for every design
+k* nondecreasing as tau falls (F=0.05),True,"k* = [3, 15, 25, 37, 47, 59]"
+Omega*log(1/tau) is within 5% of J_*(Vbar-F) at tau=1e-6 (F=0.1),True,ratio 0.9780
+Omega*log(1/tau) approaches J_*(Vbar-F) from below as tau -> 0 (F=0.1),True,"ratio 0.9758 at tau=1e-10, 0.9944 at tau=1e-150"
+optimal k grows like log(1/tau)/J: cost/log(1/tau) -> 1/J_* (F=0.1),True,1.0020 at tau=1e-150
+V_d*(tau) -> Vbar (F=0.1),True,0.997343
+information per cost of the maximizing design -> J_* (F=0.1),True,single-type library: information per cost equals J_* for every design
+k* nondecreasing as tau falls (F=0.1),True,"k* = [3, 15, 27, 37, 49, 59]"
+Omega*log(1/tau) is within 5% of J_*(Vbar-F) at tau=1e-6 (F=0.2),False,ratio 0.9497
+Omega*log(1/tau) approaches J_*(Vbar-F) from below as tau -> 0 (F=0.2),True,"ratio 0.9590 at tau=1e-10, 0.9933 at tau=1e-150"
+optimal k grows like log(1/tau)/J: cost/log(1/tau) -> 1/J_* (F=0.2),True,1.0033 at tau=1e-150
+V_d*(tau) -> Vbar (F=0.2),True,0.998300
+information per cost of the maximizing design -> J_* (F=0.2),True,single-type library: information per cost equals J_* for every design
+k* nondecreasing as tau falls (F=0.2),True,"k* = [5, 17, 29, 39, 51, 61]"
+closed form V_d = M*lambda*[(1-p)/2 - alpha p (1-p)/tau]_+ on the branch alpha_k p < tau,True,max abs error 1.11e-16 over 291 designs
+LP-optimal contingent saving is at least the symmetric ML-routing saving,True,"min LP - ML = -1.11e-16, max = 4.00e-01 over 18 designs"
+overlap bound (30) holds for every evaluated design,True,13 designs
+H_tau bounds every design saving,True,9 tail masses
+H_tau equals Vbar for tau <= p,True,H = 0.400000
+designs below 0.9 log(1/tau)/J_* have vanishing saving,True,max saving 0.00e+00 at tau=1e-150
+designs below 0.75 log(1/tau)/J_* have vanishing saving,True,max saving 0.00e+00 at tau=1e-150
+designs below 0.5 log(1/tau)/J_* have vanishing saving,True,max saving 0.00e+00 at tau=1e-150
+Delta = 0 economy: endpoint gap is zero,True,Delta = 0.00e+00
+Delta = 0 economy: every design saving is zero so no design covers F > 0,True,largest saving 0.00e+00
+heterogeneous menu: information per cost of the best design is close to but below J_*,True,"0.2231 vs J_* = 0.2231; counts [59, 0, 0]"

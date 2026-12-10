@@ -1,0 +1,15 @@
+claim,holds,detail
+"all support-vector coordinates lie in [0,1]",True,
+mean payout equals p for every architecture and law,True,max deviation 5.55e-17
+every support probability is at least .1; two states with two laws each,True,
+convex combination of first support vectors equals .582 in every coordinate,True,"[0.582, 0.582, 0.582]"
+static charge at tau=.05 is the endpoint (ES = max support for tau <= .1),True,
+brute-force simplex grid never beats the LP optimum,True,grid minimum 0.5850 at step 0.05
+identity (31) holds for scalar test laws,True,max abs error 3.33e-16
+static robust charge is nondecreasing in delta (largest admitted delta is worst),True,charge from 0.5820 to 1.0000
+Panel A closed form equals the contaminated perfect-information LP,True,max abs difference 1.33e-15
+net budget is zero at chi_F,True,
+identities (13) and (14): direct contaminated program equals chi + k * uncontaminated program at tau_hat,True,max abs difference 2.22e-15 over 24 programs
+ceiling falls as chi rises at every tau,True,
+ceiling is zero at chi=1,True,
+for chi_tau >= 1 charges equal one and savings are zero,True,"chi in {1, 1.25, 2}, all tau"

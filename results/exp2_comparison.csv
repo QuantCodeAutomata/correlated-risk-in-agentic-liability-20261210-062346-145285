@@ -1,0 +1,7 @@
+metric,paper,replicated,abs_diff,verdict
+"r_inf({1,2}) = (1+p)/2",0.6,0.6,0.0,reproduced
+r_inf^PI = p,0.2,0.2,0.0,reproduced
+Delta = (1-p)/2,0.4,0.39999999999999997,5.551115123125783e-17,reproduced
+"Omega*log(1/tau) at tau=1e-6 vs J_*(Vbar-F), F=0.05",0.07810024295997339,0.07717872868625335,0.0009215142737200449,reproduced
+"Omega*log(1/tau) at tau=1e-6 vs J_*(Vbar-F), F=0.1",0.0669430653942629,0.06547066889136836,0.0014723965028945324,reproduced
+"Omega*log(1/tau) at tau=1e-6 vs J_*(Vbar-F), F=0.2",0.04462871026284193,0.042384674070874435,0.0022440361919674953,reproduced
