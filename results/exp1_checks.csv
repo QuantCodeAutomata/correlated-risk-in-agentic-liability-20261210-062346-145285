@@ -1,0 +1,12 @@
+claim,holds,detail
+exact discrete ES equals the Rockafellar-Uryasev infimum (equation (1)),True,max abs difference over 200 random laws = 2.22e-16
+"static charge by grid search equals (1+p)/2 at a=(.5,.5)",True,grid 0.600000 at a=0.500
+routed payout has mean p,True,mean = 0.200000
+E[a(S).X | S=s] = p for every record and state,True,max deviation 2.78e-17
+optimal contingent saving is at least the routed-rule saving,True,R_tau^E = 0.216000
+Proposition 1 bounds hold at every tau <= O_E,True,8 tail masses
+"endpoint r_inf({1,2}) = (1+p)/2 = .6",True,0.600000
+"every record is compatible with both states, so limiting gain is zero",True,0.00e+00
+V_E(tau) decreases to zero as tau -> 0,True,V_E(1e-6) = 0.00e+00
+record-contingent saving -> 0 as tau -> 0,True,V_E(1e-06) = 0.00e+00
+every record excludes exactly one state,True,

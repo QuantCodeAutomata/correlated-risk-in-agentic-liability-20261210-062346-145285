@@ -1,0 +1,13 @@
+metric,paper,replicated,abs_diff,verdict
+two-state static charge R_tau^0 (tau=.1),0.6,0.6,0.0,reproduced
+routed ES,0.216,0.216,0.0,reproduced
+routed prob at 0,0.008,0.008,0.0,reproduced
+routed prob at .2,0.99,0.99,0.0,reproduced
+routed prob at 1,0.002,0.002,0.0,reproduced
+saving of the routed rule,0.384,0.384,0.0,reproduced
+overlap O_E,0.02,0.02,0.0,reproduced
+three-state static endpoint r_inf(Theta),0.75,0.75,0.0,reproduced
+"endpoint of record excluding state 3, r_inf({1,2})",0.75,0.75,0.0,reproduced
+"endpoint r_inf({1,3})",0.6,0.6,0.0,reproduced
+"endpoint r_inf({2,3})",0.6,0.6,0.0,reproduced
+limiting gain,0.0,0.0,0.0,reproduced
