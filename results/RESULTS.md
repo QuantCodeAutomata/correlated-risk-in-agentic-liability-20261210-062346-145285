@@ -93,7 +93,7 @@ Section 5, Section 7, Appendices D and G. Files: `exp6_comparison.csv`, `exp6_fi
 
 - **Parameters not specified in the paper** (chosen by the replication): for the baseline and Propositions 2, 3, 8 the paper gives no M, lambda (set to M*lambda=1), no source-error/cost grids (eps=.2 unit cost for Proposition 2 and 3; the grids in Experiment "Optimal testing depth" above), no F grid for Proposition 2 (F in {.05,.1,.2}) and no gamma_bar/tau grids for Proposition 3. The loss-law sets in the two baseline examples are taken to be singletons per state.
 - **Routing in the baseline example**: "routes to the architecture it identifies as constant" is implemented as full weight on the architecture whose payout is constant p in the reported state.
-- **Proposition 8, eta=0 boundary**: the test text of the experiment asks for information per cost to be strictly decreasing. With J_n = n I_eps the rate n I_eps/(c0 + c1 n) is strictly increasing in n (toward I_eps/c1), so deeper single sources dominate splitting and there is no finite maximizer; the implementation checks that statement. The tilted-log-likelihood variance is checked as at most n[log((1-eps)/eps)]^2 (ratio up to 1.0000); equality is not claimed.
+- **Proposition 8, eta=0 boundary**: one might expect information per cost to be strictly decreasing in depth. With J_n = n I_eps the rate n I_eps/(c0 + c1 n) is strictly increasing in n (toward I_eps/c1), so deeper single sources dominate splitting and there is no finite maximizer; the implementation checks that statement. The tilted-log-likelihood variance is checked as at most n[log((1-eps)/eps)]^2 (ratio up to 1.0000); equality is not claimed.
 - **Proposition 2, 5% tolerance at tau = 1e-6** for F=.2 narrowly fails (ratio .9497), see above; convergence is logarithmically slow.
 - **Figure 1 Panel B, chi=.75**: three values differ from the paper (above); cause not identified.
 - **Proposition 3 robust saving**: defined as the optimized contingent charge against the worst contaminated law family, following the structure of the paper's proof; the paper gives no separate numerical specification.
@@ -102,4 +102,4 @@ Section 5, Section 7, Appendices D and G. Files: `exp6_comparison.csv`, `exp6_fi
 ## Not reproduced
 
 - Figure 1 Panel B values at chi = .75 (tau = .08, .05, .025); see above.
-- The paper's CARA participation frontier (Figure 2), the Figure 3 fee comparison and Figure 4 (Sections 6-7, Appendices G-H) are outside the selected experiments and are not implemented.
+- The paper's CARA participation frontier (Figure 2), the Figure 3 fee comparison and Figure 4 (Sections 6-7, Appendices G-H) concern CARA participation and a delivery-fee comparison that this replication does not implement; only the Appendix G private-production bound table is reproduced.
