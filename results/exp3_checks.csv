@@ -1,0 +1,16 @@
+claim,holds,detail
+"J_n nondecreasing in n for every (eta, eps)",True,"30 pairs, n = 1..300"
+J_n <= I_eta and J_n -> I_eta (gap at deepest n is small),True,max gap 6.13e-12 at n=6000
+information of the majority estimate of U never exceeds J_n (data processing),True,30 pairs
+count is sufficient: J_n equals the information of the ordered record (n <= 10),True,enumerated records
+"likelihood ratio of the mixture laws lies in [eta/(1-eta), (1-eta)/eta] at every depth",True,min relative margin above lower bound -1.74e-13; max ratio to upper bound 1.000000
+preference between two depths agrees with z(J2-J1) >= J1 n2 - J2 n1 and flips at most once in z,True,"173 (eta, eps, depth pair) cases; 7 pairs skipped with J2 = J1 to machine precision"
+smallest and largest maximizing depths are nondecreasing in z,True,"400 fee ratios per (eta, eps)"
+maximizing depth sets are finite and interior to the depth grid at the tabulated fee ratios (z <= 10),True,0 cases at the grid edge
+eta = 0: J_n = n I_eps to machine precision,True,max abs error 5.12e-13
+eta = 0: tilted variance of the log-likelihood ratio is at most n [log((1-eps)/eps)]^2 (equality is not claimed),True,max ratio 1.0000
+"eta = 0: rate n I_eps/(c0 + c1 n) is strictly increasing in depth, so deeper single sources dominate splitting",True,the rate rises toward I_eps/c1 and has no finite maximizer
+eta = 0: k sources of total depth m give the information of one source of depth m at higher cost,True,
+eta = 0 funding: depth/log(1/tau) of the maximizing single source approaches 1/I_eps,True,depth*I_eps/log(1/tau) = 1.0034 at tau=1e-48
+every K-source record has overlap >= O_K of K observations of U,True,80 random records
+savings of K-source records are at most R_tau^0 - R_{tau/O_K}^0 and vanish for tau <= p O_K,True,"max saving 0.00e+00 over 240 (record, tau) cases"
