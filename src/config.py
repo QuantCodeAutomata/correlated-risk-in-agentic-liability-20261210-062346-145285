@@ -62,6 +62,7 @@ EXP4_FLIP = 0.2  # report error probability (Appendix C, Figure 1 caption)
 EXP4_REPORT_COUNTS = [1, 3, 5, 9, 15]  # numbers of independent binary reports (Figure 1 caption)
 EXP4_TAU_GRID = [0.08, 0.05, 0.025]  # tail masses (Figure 1)
 EXP4_CHI_GRID = [0.0, 0.25, 0.5, 0.75, 1.0]  # common full-loss shares of the assessed tail (Figure 1)
+EXP4_CHI_SENSITIVITY = [0.6, 0.65, 0.7, 0.72, 0.75]  # shares around the paper's chi=.75 column for a sensitivity table; implementation choice
 EXP4_PANEL_A_PAPER = [1.02, 0.69, 0.36, 0.03, -0.30]  # Panel A net budget values (Figure 1)
 EXP4_PANEL_B_PAPER = {  # Panel B ceilings, rows chi, columns tau = .08, .05, .025 (Figure 1)
     0.0: [0.29, 0.135, 0.087],

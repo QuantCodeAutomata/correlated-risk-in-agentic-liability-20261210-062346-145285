@@ -168,6 +168,20 @@ def panel_b(economy) -> tuple[pd.DataFrame, pd.DataFrame, list[dict], list[dict]
     return table, pd.DataFrame(savings), rows, checks
 
 
+def panel_b_chi_sensitivity(economy, delta: float) -> pd.DataFrame:
+    """Panel B ceilings at share values near chi=.75, with the bound ((1-chi) M lambda Delta - F)/m_min on the ceiling."""
+    records = []
+    for chi in cfg.EXP4_CHI_SENSITIVITY:
+        for tau in cfg.EXP4_TAU_GRID:
+            d = delta_bar(chi, tau)
+            r0 = robust_charge(economy, tau, None, d, P)["charge"]
+            nets = [(ML * (r0 - robust_charge(economy, tau, binary_report_record_laws(m, cfg.EXP4_FLIP), d, P)["charge"]) - F) / m
+                    for m in cfg.EXP4_REPORT_COUNTS]
+            records.append({"chi": chi, "tau": tau, "ceiling": max(max(nets), 0.0),
+                            "perfect_information_net_budget": (1 - chi) * ML * delta - F})
+    return pd.DataFrame(records)
+
+
 def saturation(economy) -> list[dict]:
     """chi_tau >= 1: every allocation has robust charge one and every diagnostic has zero saving."""
     out, ok = [], True
@@ -207,6 +221,7 @@ def run() -> dict:
     checks += c
     table_b, savings, rows_b, c = panel_b(economy)
     checks += c + saturation(economy)
+    save_table("exp4_panel_b_chi_sensitivity", panel_b_chi_sensitivity(economy, ends["delta"]))
     comparison = pd.DataFrame(rows + rows_a + rows_b)
     save_table("exp4_comparison", comparison)
     save_table("exp4_panel_a", table_a)
